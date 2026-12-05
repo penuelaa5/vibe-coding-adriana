@@ -12,20 +12,21 @@ _____
 
 - [ ] Design Match
 - [ ] Add Interactivity
-- [ ] Surgical Refinement
-- [ ] Existing Product Track
+- [x] Surgical Refinement
+- [x] Existing Product Track
 
 ## v2 build
 
-- **Shareable link:** _____
-- **Before → after:** _____
+- **Shareable link:** https://trusted-talent-intro.lovable.app/
+- **Before → after:** Generic website with a feel of why reviews if no one has stayed there to an ability to "swipe right" for those that felt like a fantastic profile even if they did not book
 - **What each pass changed:**
-  - _____
+  - Surgical Refinement: Modified the separation between the provider's page and the first impressions from her potential customers. Give it more color adding a section of pictures and verifications.
+  - Existing Product Track: Aligned with AirBnB to create that sense of similarity and reputation
 
 ## Show & Swap read, round 2
 
 _A NEW partner, a blind read. What landed differently from v1?_
 
-- **Feels like a real product, or a mockup?** _____
-- **Where interactivity fell short:** _____
-- **Would they show it to a VP?** _____
+- **Feels like a real product, or a mockup?** yes, now with the fact that no reviews added yet as that is the case, build trust with the host but incite more to join
+- **Where interactivity fell short:** the would you stay seems too far down
+- **Would they show it to a VP?** yes, it is more credible as it has the ability to build trust by what people are saying about the profile
